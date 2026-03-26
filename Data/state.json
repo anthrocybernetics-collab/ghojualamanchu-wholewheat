@@ -1,0 +1,65 @@
+{
+  "organism_state": {
+    "status": "dormant",
+    "initialized": true,
+    "last_updated": "2026-03-19T00:00:00Z"
+  },
+  "medulla": {
+    "heartbeat_counter": 0,
+    "last_pulse": null,
+    "hz": 1.0,
+    "status": "dormant"
+  },
+  "circadian": {
+    "medulla_6am_cst": {
+      "enabled": false,
+      "last_fired": null,
+      "next_scheduled": "2026-03-20T06:00:00-05:00"
+    },
+    "hippocampus_2am_cst": {
+      "enabled": false,
+      "last_fired": null,
+      "next_scheduled": "2026-03-20T02:00:00-05:00"
+    },
+    "akashic_7am_cst": {
+      "enabled": false,
+      "last_fired": null,
+      "next_scheduled": "2026-03-20T07:00:00-05:00"
+    },
+    "lethe_8pm_cst": {
+      "enabled": false,
+      "last_fired": null,
+      "next_scheduled": "2026-03-20T20:00:00-05:00"
+    }
+  },
+  "memory": {
+    "sql_initialized": false,
+    "locations": {
+      "pulse_log": "memory/pulse_log.md",
+      "heard": "memory/heard.md",
+      "seen": "memory/seen.md",
+      "territory": "memory/territory.md",
+      "planetary": "memory/planetary.md",
+      "longterm": "memory/longterm.md",
+      "akashic": "memory/akashic.md",
+      "lethe": "memory/lethe.md"
+    },
+    "consolidation_interval_hours": 24,
+    "retention_days": 30
+  },
+  "postmen": {
+    "enabled": true,
+    "registered_humans": [],
+    "message_queue": []
+  },
+  "menagerie": {
+    "active_archetypes": [],
+    "total_possible": 11
+  },
+  "token_tracking": {
+    "budget_per_day": 300,
+    "spent_today": 0,
+    "remaining": 300,
+    "reset_time": "2026-03-20T00:00:00Z"
+  }
+}
